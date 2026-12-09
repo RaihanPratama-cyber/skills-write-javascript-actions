@@ -1,7 +1,8 @@
 {
   "name": "skills-write-javascript-actions",
   "version": "1.0.0",
-  "description": "A JavaScript action that returns a random joke",
+  "description": "",
+  "type": "module",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -11,7 +12,8 @@
   "license": "ISC",
   "dependencies": {
     "@actions/core": "^1.11.1",
-    "@actions/github": "^6.0.1",
-    "node-fetch": "^2.7.0"
+    "@vercel/ncc": "^0.38.3",
+    "request": "^2.88.2",
+    "request-promise": "^4.2.6"
   }
 }
