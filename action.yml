@@ -1,0 +1,8 @@
+name: "Joke Action"
+description: "Fetches a random joke and exposes it as an output"
+outputs:
+  joke:
+    description: "A random joke"
+runs:
+  using: "node20"
+  main: "dist/index.js"
