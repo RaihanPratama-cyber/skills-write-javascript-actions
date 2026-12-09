@@ -26,6 +26,7 @@ async function run() {
   try {
     const joke = await getJoke();
     console.log(joke);
+    setOutput('joke', joke);
     setOutput('joke-output', joke);
   } catch (error) {
     console.error(error.message);
